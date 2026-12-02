@@ -738,6 +738,14 @@ body.cs .bubbles { z-index: 0; }
 .explainer .shot-card { margin: 0; }
 .explainer video { display: block; aspect-ratio: 4 / 5; object-fit: cover; }
 .explainer-copy h2 { margin-bottom: .6em; }
+/* one vertical episode: copy beside a phone-shaped reel */
+.explainer--single .shot-card { width: 100%; max-width: 24rem; justify-self: center; }
+.explainer--single video { aspect-ratio: 9 / 16; }
+@media (min-width: 40rem) { .explainer--single { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; } .explainer--single .explainer-copy { grid-column: auto; } }
+@media (min-width: 64rem) { .explainer--single { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); } }
+.credits { margin: .2rem .4rem .3rem; font-size: .75rem; color: var(--ink-soft); line-height: 1.45; }
+.credits summary { cursor: pointer; font-weight: 600; color: var(--ink-soft); }
+.credits p { margin: .4rem 0 0; }
 .explainer-copy p { max-width: 52ch; color: var(--ink-soft); }
 .explainer-copy .chips { margin-top: 1.4rem; }
 
