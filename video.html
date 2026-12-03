@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..800;1,300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=19">
+<link rel="stylesheet" href="style.css?v=20">
 </head>
 <body class="page-video">
 <canvas class="marble" aria-hidden="true"></canvas>
@@ -56,8 +56,8 @@
     <div class="wrap">
       <p class="eyebrow" data-hero>Video</p>
       <h1 data-hero>Video for marine and infrastructure.</h1>
-      <p class="lead" data-hero>A Spanish corporate film, product and project videos for the marine and infrastructure lines, and Marketing Mental Models, an explainer series built with AI. Each one made for where it runs: LinkedIn, the website and sales.</p>
-      <nav class="jump" aria-label="On this page" data-hero><a class="pill pill--sm" href="#work" data-sound>Selected work</a><a class="pill pill--sm" href="#explainer" data-sound>AI explainer</a><a class="pill pill--sm" href="#rules" data-sound>Brand rules</a></nav>
+      <p class="lead" data-hero>A Spanish corporate film, product and project videos for the marine and infrastructure lines, and Marketing Mental Models, a short explainer series built with AI. Each one made for where it runs: LinkedIn, the website and sales.</p>
+      <nav class="jump" aria-label="On this page" data-hero><a class="pill pill--sm" href="#work" data-sound>Selected work</a><a class="pill pill--sm" href="#explainer" data-sound>Explainer series</a><a class="pill pill--sm" href="#rules" data-sound>Brand rules</a></nav>
     </div>
   </section>
   <section class="section " id="work">
@@ -93,23 +93,32 @@
     </div>
   </section>
   <section class="section " id="explainer">
-    <div class="wrap explainer explainer--single">
-      <div class="explainer-copy" data-reveal>
-        <p class="meta">New &middot; Built with AI</p>
-        <h2>Marketing Mental Models, built with AI.</h2>
-        <p>A short series that explains one marketing decision per video. No.&nbsp;01 argues that a go-to-market strategy starts with why a customer would buy now, not with choosing channels, and walks through five decisions: market, moment, message, motion and metric.</p>
-        <p>I write the script. Each video is composed as code in HyperFrames as an editorial photo collage and voiced with ElevenLabs. Examples are hypothetical and labelled on screen.</p>
-        <ul class="chips"><li>9:16 for Reels, Shorts and LinkedIn</li><li>Captions burned in, plus a clean cut</li><li>Licensed archive photography</li><li>Hypothetical examples, labelled</li></ul>
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <p class="meta">Series &middot; Built with AI</p>
+        <h2>Marketing Mental Models</h2>
+        <p>Short explainers, one marketing decision per video, for anyone who plans marketing. I write the scripts; the <a href="ai.html#explainers" data-sound>AI desk</a> composes each one as code in HyperFrames, voices it with ElevenLabs and checks it before I approve. Examples are hypothetical and labelled on screen.</p>
+      </header>
+      <div class="vid-grid vid-grid--tall">
+        <figure class="shot-card glass" data-reveal>
+          <video src="images/v-mmm01-gtm.mp4" poster="images/v-mmm01-gtm-poster.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" data-autoplay aria-label="Marketing Mental Models No. 01: your GTM strategy is not a campaign plan. Five decisions: market, moment, message, motion and metric."></video>
+          <figcaption><b>No.&nbsp;01 &middot; Your GTM strategy is not a campaign plan</b> &middot; Five decisions come before any channel: market, moment, message, motion and metric. 70&nbsp;seconds</figcaption>
+        </figure>
+        <figure class="shot-card glass" data-reveal>
+          <video src="images/v-mmm02-dep.mp4" poster="images/v-mmm02-dep-poster.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" data-autoplay aria-label="Marketing Mental Models No. 02: high impact, low effort, wrong priority? The Dependency Lens adds enabling impact and readiness to the impact-effort matrix."></video>
+          <figcaption><b>No.&nbsp;02 &middot; High impact. Low effort. Wrong priority?</b> &middot; The Dependency Lens: an impact-effort matrix that also asks what a project unlocks and whether it can start. 61&nbsp;seconds</figcaption>
+        </figure>
+        <figure class="shot-card glass" data-reveal>
+          <video src="images/v-mmm03-ready.mp4" poster="images/v-mmm03-ready-poster.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" data-autoplay aria-label="Marketing Mental Models No. 03: high priority, not ready. The Readiness Gate sorts work into execute, unblock, reconsider and defer."></video>
+          <figcaption><b>No.&nbsp;03 &middot; High priority. Not ready.</b> &middot; The Readiness Gate: rate value and readiness separately, then execute, unblock, reconsider or defer. 65&nbsp;seconds</figcaption>
+        </figure>
       </div>
-      <figure class="shot-card glass" data-reveal>
-        <video src="images/v-mmm01-gtm.mp4" poster="images/v-mmm01-gtm-poster.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" data-autoplay aria-label="Marketing Mental Models No. 01: your GTM strategy is not a campaign plan. Five decisions: market, moment, message, motion and metric."></video>
-        <figcaption><b>No.&nbsp;01 &middot; Your GTM strategy is not a campaign plan</b> &middot; 70 seconds</figcaption>
-        <details class="credits">
-          <summary>Credits</summary>
-          <p>Voice: AI narration (ElevenLabs). Music: HeyGen catalogue.</p>
-          <p>Photos, CC BY: megaphone (DigitaltMuseum, CC BY 4.0); laptop by PantheraLeo1359531 (CC BY 4.0); microphone by Shixart1985 (CC BY 2.0); office building by SteveMi (CC BY 3.0); brochure, Museums Victoria (CC BY 4.0); tape measure by Brett Jordan (CC BY 2.0). Other photos are CC0 or public domain (Wikimedia Commons, Museums Victoria, WordPress Photos).</p>
-        </details>
-      </figure>
+      <ul class="chips chips--center" data-reveal><li>9:16 for Reels, Shorts and LinkedIn</li><li>Captions burned in, plus a clean cut</li><li>Openly licensed archive photography</li><li>Hypothetical examples, labelled</li></ul>
+      <details class="credits credits--series" data-reveal>
+        <summary>Credits</summary>
+        <p>Voice: AI narration (ElevenLabs). Music in No.&nbsp;01: HeyGen catalogue. The frameworks in No.&nbsp;02 and No.&nbsp;03 are simplified decision aids, not validated scoring methods.</p>
+        <p>Photos, CC BY: megaphone (DigitaltMuseum, CC BY 4.0); laptop by PantheraLeo1359531 (CC BY 4.0); microphone by Shixart1985 (CC BY 2.0); office building by SteveMi (CC BY 3.0); brochure, Museums Victoria (CC BY 4.0); tape measure by Brett Jordan (CC BY 2.0); dominoes by Louise (CC BY 2.0); sticky notes by Dean Hochman (CC BY 4.0); folder by allispossible.org.uk (CC BY 2.0); padlock by Tim Reckmann (CC BY 2.0); bar graph, City of Boston Archives (CC BY 2.0); padlocks by Peter H&auml;ll / Tekniska museet (CC BY 4.0); keys by ~Brenda-Starr~ (CC BY 2.0); storage box by Creative Tools (CC BY 2.0). Photos were cut out and converted to duotone. Others are CC0 or public domain (Wikimedia Commons, Museums Victoria, WordPress Photos).</p>
+      </details>
     </div>
   </section>
   <section class="section " id="rules">

@@ -767,3 +767,11 @@ body.cs .bubbles { z-index: 0; }
 .sub-head h3 { font-size: clamp(1.3rem, 1.1rem + .8vw, 1.6rem); margin-bottom: .3em; }
 .sub-head p { color: var(--ink-soft); }
 .notes + .chips, .work-grid + .chips { margin-top: 1.5rem; }
+
+/* Marketing Mental Models series row */
+.vid-grid--tall video { aspect-ratio: 9 / 16; object-fit: cover; }
+@media (max-width: 45.99rem) { .vid-grid--tall .shot-card { width: 100%; max-width: 22rem; justify-self: center; } }
+.credits--series { max-width: 48rem; margin: 1.25rem auto 0; text-align: left; }
+.feature--reel .media video { display: block; width: 100%; max-width: 20rem; margin-inline: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: calc(var(--r-lg) - 10px); background: #1E1B38; }
+.feature--reel .media figcaption { text-align: center; }
+@media (min-width: 58rem) { .feature--reel { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); } }
